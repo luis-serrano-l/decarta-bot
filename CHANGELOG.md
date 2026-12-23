@@ -7,6 +7,8 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ## [Unreleased]
 
+## [1.2.0] - 2026-12-22
+
 ### Added
 
 - `/build` and the **Build my menu** button on `/start`: build or change a
@@ -45,6 +47,12 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 - New logo: a menu sheet with a "published" reply bubble, replacing the
   hand-drawn badge. The README shows it with the project name, in a light
   and a dark version, and the snap has it as its Store icon.
+
+### Security
+
+- Built with Go 1.27.5, which fixes four standard-library vulnerabilities
+  in `net/http` and `encoding/json` (GO-2026-7052, GO-2026-7051,
+  GO-2026-7049, GO-2026-7038).
 
 ## [1.1.0] - 2026-11-13
 
@@ -163,6 +171,7 @@ fresh `.env.example`.
 - Authorisation through `ALLOWED_USER_IDS`; only `meals.json` and
   `menu.json` files accepted.
 
-[Unreleased]: https://github.com/luis-serrano-l/decarta-bot/compare/v1.1.0...HEAD
+[Unreleased]: https://github.com/luis-serrano-l/decarta-bot/compare/v1.2.0...HEAD
+[1.2.0]: https://github.com/luis-serrano-l/decarta-bot/compare/v1.1.0...v1.2.0
 [1.1.0]: https://github.com/luis-serrano-l/decarta-bot/compare/v1.0.0...v1.1.0
 [1.0.0]: https://github.com/luis-serrano-l/decarta-bot/releases/tag/v1.0.0
