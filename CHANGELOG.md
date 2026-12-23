@@ -48,6 +48,12 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
   hand-drawn badge. The README shows it with the project name, in a light
   and a dark version, and the snap has it as its Store icon.
 
+### Security
+
+- Built with Go 1.27.5, which fixes four standard-library vulnerabilities
+  in `net/http` and `encoding/json` (GO-2026-7052, GO-2026-7051,
+  GO-2026-7049, GO-2026-7038).
+
 ## [1.1.0] - 2026-11-13
 
 ### Added
